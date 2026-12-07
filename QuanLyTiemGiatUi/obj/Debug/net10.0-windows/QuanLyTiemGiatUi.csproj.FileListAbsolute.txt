@@ -1,0 +1,17 @@
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.frmMain.resources
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.AssemblyInfo.cs
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\bin\Debug\net10.0-windows\QuanLyTiemGiatUi.exe
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\bin\Debug\net10.0-windows\QuanLyTiemGiatUi.deps.json
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\bin\Debug\net10.0-windows\QuanLyTiemGiatUi.runtimeconfig.json
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\bin\Debug\net10.0-windows\QuanLyTiemGiatUi.dll
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\bin\Debug\net10.0-windows\QuanLyTiemGiatUi.pdb
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.dll
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\refint\QuanLyTiemGiatUi.dll
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.pdb
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTiemGiatUi.genruntimeconfig.cache
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\ref\QuanLyTiemGiatUi.dll
+C:\Users\Admin\Documents\LapTrinhTrucQuan\QuanLyTiemGiatUi\QuanLyTiemGiatUi\obj\Debug\net10.0-windows\QuanLyTi.F85B93A3.Up2Date
