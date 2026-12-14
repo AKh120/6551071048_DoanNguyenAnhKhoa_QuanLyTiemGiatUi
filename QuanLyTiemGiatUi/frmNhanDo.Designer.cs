@@ -55,7 +55,7 @@
             label19 = new Label();
             txtTienCoc = new TextBox();
             label18 = new Label();
-            label17 = new Label();
+            txtGiamGia = new TextBox();
             label16 = new Label();
             label15 = new Label();
             label14 = new Label();
@@ -191,6 +191,7 @@
             txtGhiChuMon.Name = "txtGhiChuMon";
             txtGhiChuMon.Size = new Size(157, 27);
             txtGhiChuMon.TabIndex = 14;
+            txtGhiChuMon.KeyDown += txtGhiChuMon_KeyDown;
             // 
             // txtTenMon
             // 
@@ -303,7 +304,7 @@
             groupBox4.Controls.Add(label19);
             groupBox4.Controls.Add(txtTienCoc);
             groupBox4.Controls.Add(label18);
-            groupBox4.Controls.Add(label17);
+            groupBox4.Controls.Add(txtGiamGia);
             groupBox4.Controls.Add(label16);
             groupBox4.Controls.Add(label15);
             groupBox4.Controls.Add(label14);
@@ -334,6 +335,8 @@
             txtTienCoc.Name = "txtTienCoc";
             txtTienCoc.Size = new Size(231, 27);
             txtTienCoc.TabIndex = 29;
+            txtTienCoc.Text = "0";
+            txtTienCoc.TextAlign = HorizontalAlignment.Right;
             txtTienCoc.TextChanged += txtTienCoc_TextChanged;
             // 
             // label18
@@ -346,14 +349,15 @@
             label18.TabIndex = 28;
             label18.Text = "0";
             // 
-            // label17
+            // txtGiamGia
             // 
-            label17.AutoSize = true;
-            label17.Location = new Point(276, 96);
-            label17.Name = "label17";
-            label17.Size = new Size(17, 20);
-            label17.TabIndex = 27;
-            label17.Text = "0";
+            txtGiamGia.Location = new Point(103, 92);
+            txtGiamGia.Name = "txtGiamGia";
+            txtGiamGia.Size = new Size(231, 27);
+            txtGiamGia.TabIndex = 27;
+            txtGiamGia.Text = "0";
+            txtGiamGia.TextAlign = HorizontalAlignment.Right;
+            txtGiamGia.TextChanged += txtGiamGia_TextChanged;
             // 
             // label16
             // 
@@ -432,7 +436,9 @@
             // 
             dgvChiTiet.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvChiTiet.Location = new Point(12, 271);
+            dgvChiTiet.BackgroundColor = Color.White;
             dgvChiTiet.Name = "dgvChiTiet";
+            dgvChiTiet.KeyDown += dgvChiTiet_KeyDown;
             dgvChiTiet.RowHeadersWidth = 51;
             dgvChiTiet.Size = new Size(567, 244);
             dgvChiTiet.TabIndex = 16;
@@ -446,7 +452,7 @@
             btnLuuIn.Name = "btnLuuIn";
             btnLuuIn.Size = new Size(352, 46);
             btnLuuIn.TabIndex = 17;
-            btnLuuIn.Text = "Lưu & In phiếu";
+            btnLuuIn.Text = "Lưu && In phiếu";
             btnLuuIn.UseVisualStyleBackColor = false;
             btnLuuIn.Click += btnLuuIn_Click;
             // 
@@ -526,7 +532,7 @@
         private Label lblPhuThu;
         private Label lblTamTinh;
         private Label label18;
-        private Label label17;
+        private TextBox txtGiamGia;
         private Label label16;
         private Label label15;
         private Label label19;

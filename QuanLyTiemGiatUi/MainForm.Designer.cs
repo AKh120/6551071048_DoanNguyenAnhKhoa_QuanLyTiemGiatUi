@@ -276,6 +276,7 @@
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MainMenuStrip = tsMain;
             Name = "frmMain";
+            Load += frmMain_Load;
             Text = "MainForm - Quản lý tiệm giặt ủi";
             tsMain.ResumeLayout(false);
             tsMain.PerformLayout();

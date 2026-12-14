@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\frmquanlydon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmquanlydon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\frmquanlydon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmquanlydon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\frmquanlydon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmquanlydon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,42 +38,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmNhanDo.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
-              "RelativeDocumentMoniker": "frmNhanDo.cs",
-              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
-              "RelativeToolTip": "frmNhanDo.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAQwOwAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAowF4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T03:30:16.112Z",
+              "WhenOpened": "2026-12-14T09:14:25.479Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "frmNhanDo.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
-              "RelativeDocumentMoniker": "frmNhanDo.cs",
-              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs [Design]",
-              "RelativeToolTip": "frmNhanDo.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "frmQuanLyDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.cs",
+              "RelativeDocumentMoniker": "frmQuanLyDon.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.cs [Design]",
+              "RelativeToolTip": "frmQuanLyDon.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T02:41:15.219Z",
+              "WhenOpened": "2026-12-14T09:14:05.678Z",
               "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
-              "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwDcAAAAJAAAAAAAAAA==",
+              "Title": "frmQuanLyDon.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.cs",
+              "RelativeDocumentMoniker": "frmQuanLyDon.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.cs",
+              "RelativeToolTip": "frmQuanLyDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T02:05:45.573Z",
+              "WhenOpened": "2026-12-14T09:12:47.389Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmQuanLyDon.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.Designer.cs",
+              "RelativeDocumentMoniker": "frmQuanLyDon.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmQuanLyDon.Designer.cs",
+              "RelativeToolTip": "frmQuanLyDon.Designer.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAQwPIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:12:37.906Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

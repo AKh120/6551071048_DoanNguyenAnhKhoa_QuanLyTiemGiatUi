@@ -10,6 +10,12 @@
     <Compile Update="frmNhanDo.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="frmPhieuHenTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmQuanLyDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
