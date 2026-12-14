@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuanLyTiemGiatUi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ed5974503917491b6cab9816f131f829e9e67d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuanLyTiemGiatUi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuanLyTiemGiatUi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

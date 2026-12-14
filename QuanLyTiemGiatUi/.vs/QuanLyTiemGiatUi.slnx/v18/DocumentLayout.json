@@ -1,0 +1,80 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:frmnhando.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|c:\\users\\admin\\documents\\laptrinhtrucquan\\quanlytiemgiatui\\quanlytiemgiatui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85101DA-0A1D-C028-5443-6DD26CD33127}|QuanLyTiemGiatUi.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmNhanDo.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
+              "RelativeDocumentMoniker": "frmNhanDo.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
+              "RelativeToolTip": "frmNhanDo.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAQwOwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:30:16.112Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmNhanDo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs",
+              "RelativeDocumentMoniker": "frmNhanDo.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\frmNhanDo.cs [Design]",
+              "RelativeToolTip": "frmNhanDo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:41:15.219Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\LapTrinhTrucQuan\\QuanLyTiemGiatUi\\QuanLyTiemGiatUi\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:05:45.573Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
